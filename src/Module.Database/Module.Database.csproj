@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks Condition="'$(LibraryTfm)' == ''">net10.0;net11.0</TargetFrameworks>
+    <TargetFrameworks Condition="'$(LibraryTfm)' != ''">$(LibraryTfm)</TargetFrameworks>
+    <RootNamespace>Cdax.Database</RootNamespace>
+    <AssemblyName>Cdax.Database</AssemblyName>
+    <PackageId>Cdax.Database</PackageId>
+    <IsAotCompatible>true</IsAotCompatible>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>database;migrations;planner;provider-neutral;cdax</PackageTags>
+    <Description>Provider-neutral database logic for .NET: the migration planner, namespace ordering, history diff and embedded or in-memory migration sources. No provider package and no Cdax.Core reference.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Module.Database.Abstractions\Module.Database.Abstractions.csproj" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

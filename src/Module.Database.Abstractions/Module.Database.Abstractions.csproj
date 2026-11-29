@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- net10.0 is the LTS consumer floor; net11.0 is the current stable target. CI can pin one of them per SDK. -->
+    <TargetFrameworks Condition="'$(LibraryTfm)' == ''">net10.0;net11.0</TargetFrameworks>
+    <TargetFrameworks Condition="'$(LibraryTfm)' != ''">$(LibraryTfm)</TargetFrameworks>
+    <RootNamespace>Cdax.Database</RootNamespace>
+    <AssemblyName>Cdax.Database.Abstractions</AssemblyName>
+    <PackageId>Cdax.Database.Abstractions</PackageId>
+    <IsAotCompatible>true</IsAotCompatible>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>database;migrations;provider;abstractions;cdax</PackageTags>
+    <Description>Provider-neutral database contracts for .NET: IDatabase, capabilities, SQL dialect, migration runner and change notifier contracts, and the neutral migration types. No provider package; providers (Postgres and others) are separate modules.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

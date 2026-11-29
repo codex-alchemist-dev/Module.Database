@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework Condition="'$(LibraryTfm)' == ''">net11.0</TargetFramework>
+    <TargetFramework Condition="'$(LibraryTfm)' != ''">$(LibraryTfm)</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3.mtp-v2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Sql\**\*.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Module.Database\Module.Database.csproj" />
+    <ProjectReference Include="..\..\src\Module.Database.Abstractions\Module.Database.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

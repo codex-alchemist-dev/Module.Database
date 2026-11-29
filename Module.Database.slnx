@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Module.Database.Abstractions/Module.Database.Abstractions.csproj" />
+    <Project Path="src/Module.Database/Module.Database.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Module.Database.Tests/Module.Database.Tests.csproj" />
+  </Folder>
+</Solution>
