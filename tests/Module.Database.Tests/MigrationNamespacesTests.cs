@@ -7,7 +7,7 @@ public sealed class MigrationNamespacesTests
     [Theory]
     [InlineData("common")]
     [InlineData("linux")]
-    [InlineData("bazaar_db2")]
+    [InlineData("example_db2")]
     [InlineData("a")]
     public void SnakeCaseNamesAreValid(string name)
     {
