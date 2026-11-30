@@ -3,7 +3,7 @@
 Provider-neutral database contracts and migration planning for .NET.
 
 - **Packages:** `Cdax.Database.Abstractions` (contracts) and `Cdax.Database` (planner and sources)
-- **Targets:** `net10.0` (LTS) and `net11.0`
+- **Targets:** `net11.0` (current stable) and the `net12.0` preview (advisory)
 - **Dependencies:** none beyond the .NET base library
 - **Licence:** AGPL-3.0-only
 
