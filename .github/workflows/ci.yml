@@ -19,11 +19,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: net10.0 (LTS)
-            sdk: '10.0.x'
-            quality: ga
-            tfm: net10.0
-            advisory: false
           - name: net11.0 (stable)
             sdk: '11.0.x'
             quality: ga
