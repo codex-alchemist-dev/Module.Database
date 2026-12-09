@@ -7,12 +7,10 @@ F:Cdax.Database.DatabaseCapabilities.JsonDocuments
 F:Cdax.Database.DatabaseCapabilities.None
 F:Cdax.Database.DatabaseCapabilities.Transactions
 F:Cdax.Database.DatabaseCapabilities.VectorSearch
-F:Cdax.Database.DatabaseCapabilities.value__
 F:Cdax.Database.MigrationFile.NoTransactionMarker
 F:Cdax.Database.SchemaState.Ahead
 F:Cdax.Database.SchemaState.Behind
 F:Cdax.Database.SchemaState.Current
-F:Cdax.Database.SchemaState.value__
 M:Cdax.Database.AppliedMigration.#ctor(System.String,System.Int32,System.String)
 M:Cdax.Database.AppliedMigration.Deconstruct(System.String&,System.Int32&,System.String&)
 M:Cdax.Database.AppliedMigration.Equals(Cdax.Database.AppliedMigration)
