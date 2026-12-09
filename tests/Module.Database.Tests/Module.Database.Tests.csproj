@@ -17,5 +17,6 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\Module.Database\Module.Database.csproj" />
     <ProjectReference Include="..\..\src\Module.Database.Abstractions\Module.Database.Abstractions.csproj" />
+    <ProjectReference Include="..\..\external\Module.Testing\src\Cdax.Testing.ModuleContracts\Cdax.Testing.ModuleContracts.csproj" />
   </ItemGroup>
 </Project>
